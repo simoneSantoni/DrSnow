@@ -1,6 +1,6 @@
 name = "DrSnow"
 uuid = "7c9d4e4a-8f3b-4d5e-9c2a-1f8e7b6a5c4d"
-version = "0.2.0-DEV"
+version = "0.2.0"
 authors = ["Simone Santoni and contributors"]
 
 [deps]
